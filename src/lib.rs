@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-samba: samba component model.
 //!
 //! Real implementation: samba_items, events, validation, deterministic storage.

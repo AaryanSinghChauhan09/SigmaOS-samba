@@ -1,6 +1,6 @@
 //! SigmaSMB - Server Message Block (SMB/CIFS) Client and Server Support
 //!
-//! Inspired by Samba and cifs-utils (SMB2/SMB3 protocols), this module provides
+//! SigmaOS-native component
 //! comprehensive cross-platform file and print sharing, remote CIFS mounts, and
 //! authentication management for SigmaOS.
 //!
