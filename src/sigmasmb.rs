@@ -11,7 +11,6 @@
 //! - Session connection state tracking (Connected, AuthFailed, Disconnected)
 //! - Global instance and convenience API
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::{String, ToString};
