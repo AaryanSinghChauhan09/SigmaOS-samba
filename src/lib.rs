@@ -1,5 +1,7 @@
 //! SigmaOS-samba — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod sigmasmb;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
