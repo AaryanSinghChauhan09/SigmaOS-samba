@@ -1,6 +1,6 @@
 ---
 name: sigmaos-samba-maintenance
-description: Maintain SigmaOS-samba (system): Samba
+description: "Maintain SigmaOS-samba (system): Samba"
 ---
 
 # SigmaOS-samba Maintenance & Parity Skill
