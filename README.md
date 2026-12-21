@@ -1,6 +1,6 @@
 # SigmaOS-samba
 
-- **Description:** Samba
+- **Description:** SigmaOS-samba — Cloud component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~494 non-empty LOC
 - **Tests:** `tests/` present
