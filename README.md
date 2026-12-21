@@ -1,6 +1,6 @@
 # SigmaOS-samba
 
-- **Description:** SigmaOS-samba — Cloud component for SigmaOS.
+- **Description:** Samba — SMB/CIFS file and printer sharing for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~494 non-empty LOC
 - **Tests:** `tests/` present
