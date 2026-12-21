@@ -3,7 +3,7 @@ name = "SigmaOS-samba"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-samba — Cloud component for SigmaOS."
+description = "Samba — SMB/CIFS file and printer sharing for SigmaOS"
 upstream = []
 
 [contract]
