@@ -4,7 +4,7 @@ Samba
 
 ## Overview
 
-`SigmaOS-samba` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-samba` — Samba — SMB/CIFS file and printer sharing for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
