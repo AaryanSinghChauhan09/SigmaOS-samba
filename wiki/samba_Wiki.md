@@ -4,7 +4,7 @@ Samba
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-samba`
 - **Maturity:** Implemented
 - **Language:** rust
 
