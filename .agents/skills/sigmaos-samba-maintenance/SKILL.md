@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-samba` code, tests, manifests, or doc
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmasmb" |
+| **Provides** | "sigmaos-samba" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
