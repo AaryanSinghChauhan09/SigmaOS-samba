@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Samba — SMB/CIFS file and printer sharing for SigmaOS
+- **Description:** SMB/CIFS file and printer sharing for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-samba` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes

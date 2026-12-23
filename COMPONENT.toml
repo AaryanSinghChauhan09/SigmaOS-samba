@@ -3,7 +3,7 @@ name = "SigmaOS-samba"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Samba — SMB/CIFS file and printer sharing for SigmaOS"
+description = "SMB/CIFS file and printer sharing for SigmaOS"
 license = "GPL-3.0-or-later"
 upstream = []
 
